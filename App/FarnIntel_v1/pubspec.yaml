@@ -1,0 +1,79 @@
+name: agrofast
+description: "A new Flutter project."
+publish_to: 'none'  # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.4 <4.0.0"  # Compatible with Flutter 3.5.x.
+
+dependencies:
+  flutter:
+    sdk: flutter 
+  lucide_icons: ^0.257.0
+  carousel_slider: 5.0.0
+  permission_handler: 
+  animated_text_kit:  
+  easy_localization: ^3.0.0 
+  image_picker:
+  share_plus:
+  google_fonts: 
+  url_launcher: ^6.3.1
+  fl_chart: ^0.40.0
+  http:
+  camera:
+  shared_preferences:
+  
+  
+ 
+  
+  
+  
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0  # Linting for better code quality.
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/images/fondo.jpg
+    - assets/images/maiz1.jpg
+    - assets/images/maiz2.jpg
+    - assets/images/maiz3.jpg
+    - assets/images/maiz4.jpg
+    - assets/images/maiz5.jpg
+    - assets/images/maiz6.jpg
+    - assets/images/cigarrita.jpg
+    - assets/images/tortuguillas.jpg
+    - assets/images/barrenador.jpg
+    - assets/images/gusano_alambre.jpg
+    - assets/images/gusano_cuerudo.jpg
+    - assets/images/gusano_elotero.jpg
+    - assets/images/gusanogris.jpg
+    - assets/images/pulgonv.jpg
+    - assets/images/taladro.jpg
+    - assets/images/gualpa.jpg
+    - assets/images/moscasemb.jpg
+    - assets/images/cogollero.jpg
+    - assets/images/barrrenadors.jpg
+    - assets/images/diatraea.jpg
+    - assets/images/1r.jpg
+    - assets/images/2m.jpg
+    - assets/images/3.jpg
+    - assets/images/4.jpg
+    - assets/images/5.jpg
+    - assets/images/6.jpg
+    - assets/images/7.jpg
+    - assets/images/8.jpg
+
+    - assets/lang/en.json
+    - assets/lang/es.json
+  fonts:
+    - family: JosefinSans
+      fonts:
+        - asset: assets/fonts/JosefinSans-Regular.ttf
+        - asset: assets/fonts/JosefinSans-Bold.ttf
+          weight: 700

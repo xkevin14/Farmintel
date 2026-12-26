@@ -1,0 +1,15 @@
+# Rutas de las imágenes y etiquetas
+train: C:\Users\ediso\OneDrive\Escritorio\ultralytics-main\data
+val: C:\Users\ediso\OneDrive\Escritorio\ultralytics-main\data
+
+# Número de clases
+nc: 6
+
+# Nombres de las clases
+names:
+  - Adultas
+  - Con_daño
+  - Huevos
+  - Larvas
+  - Maiz_sano
+  - Otras
